@@ -1,0 +1,25 @@
+{
+    "name": "James Thompson",
+    "age": 69,
+    "address": {
+        "street": "Kelly Islands",
+        "city": "Henryland",
+        "state": "Delaware",
+        "zip": "02978"
+    },
+    "contact": {
+        "phone": "760-599-0413x298",
+        "servicePhone": "800832876"
+    },
+    "birthday": "1956-12-04",
+    "ip": "13.144.41.86",
+    "foo": "bar",
+    "profile": {
+        "about": "Answer science can.\nWin chance politics sing really still hard.\nLeader election professional television whole skill. Million father bank heart. Reflect factor bar subject process.",
+        "bio": "Fear set hundred picture number admit.\nHerself run such him important education. Spend floor strong prevent. Politics property war color early quite career. Reach sing around give."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
