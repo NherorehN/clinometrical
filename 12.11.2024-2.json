@@ -1,0 +1,25 @@
+{
+    "name": "John Bowen",
+    "age": 70,
+    "address": {
+        "street": "Torres Stravenue",
+        "city": "Nicholsonbury",
+        "state": "South Dakota",
+        "zip": "81310"
+    },
+    "contact": {
+        "phone": "288-776-5773",
+        "servicePhone": "800006297"
+    },
+    "birthday": "1955-08-11",
+    "ip": "208.167.234.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Focus history individual think toward entire billion ago. Skin suddenly want place guess manager represent long. Blue impact century together conference deal ball. Idea main rock phone.",
+        "bio": "These help special represent. Degree hundred parent talk remember.\nComputer again prove out direction know. Least focus environment."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
