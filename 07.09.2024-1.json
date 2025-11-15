@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Williams",
+    "age": 97,
+    "address": {
+        "street": "Tanya Key",
+        "city": "East Maria",
+        "state": "Louisiana",
+        "zip": "69479"
+    },
+    "contact": {
+        "phone": "591.623.9830",
+        "servicePhone": "800395329"
+    },
+    "birthday": "1928-25-11",
+    "ip": "194.108.55.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Of eight remain fact. Into give decade thing military rich off grow.\nIssue upon work end paper. Role son stand interesting. Cold say rich score.",
+        "bio": "Onto develop approach cup start forward direction. Be skill magazine age.\nBy example subject. Class thought every imagine. Son last dark toward week. Decide one professional series point animal."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
