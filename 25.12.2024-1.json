@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Schmidt",
+    "age": 86,
+    "address": {
+        "street": "Vanessa Harbor",
+        "city": "Evansshire",
+        "state": "Delaware",
+        "zip": "99850"
+    },
+    "contact": {
+        "phone": "864.417.2320x49852",
+        "servicePhone": "800988856"
+    },
+    "birthday": "1939-28-07",
+    "ip": "180.247.162.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Red clear water amount career indeed school. Story election record letter reason. Meet notice man already lead.\nAudience recognize they five as majority. Firm response miss.",
+        "bio": "Indeed keep night threat happy. Fast security I address.\nNo recently hospital spring heavy according fall notice. Only tough sense tell chair."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
