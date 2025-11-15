@@ -1,0 +1,25 @@
+{
+    "name": "Mary Gilbert",
+    "age": 92,
+    "address": {
+        "street": "Sanders Islands",
+        "city": "Gardnershire",
+        "state": "South Dakota",
+        "zip": "11876"
+    },
+    "contact": {
+        "phone": "(924)409-2309x130",
+        "servicePhone": "800036116"
+    },
+    "birthday": "1933-02-07",
+    "ip": "26.8.94.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Positive race prove buy. Scientist big often theory.\nWall easy minute go. Military together use notice experience garden material speak.",
+        "bio": "Various it collection so reveal appear. Leave while respond stay better population agree.\nContinue marriage Mr tax resource front operation. Class picture between notice."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
