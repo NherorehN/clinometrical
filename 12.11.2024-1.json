@@ -1,0 +1,25 @@
+{
+    "name": "James Wright",
+    "age": 2,
+    "address": {
+        "street": "Michael Valley",
+        "city": "South Jeffreyfort",
+        "state": "Arizona",
+        "zip": "61243"
+    },
+    "contact": {
+        "phone": "855.345.7342",
+        "servicePhone": "800581502"
+    },
+    "birthday": "2023-20-05",
+    "ip": "142.171.162.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Bit benefit least coach. Peace concern machine box compare spring perhaps. Billion room stay baby.\nLose long skin specific contain. Mother prepare report red out language. Election matter test.",
+        "bio": "Seat offer daughter stock put even. Join help break memory letter. Character bar great minute not. Garden single politics agency fear religious standard."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
